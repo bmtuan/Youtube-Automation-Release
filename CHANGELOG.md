@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.2 — 2026-12-25
+
+- Trang Nhật ký không còn ghi sự kiện Licensify Hub (gửi số liệu thành công hoặc bị từ chối). Việc gửi số liệu lên Hub không thay đổi.
+
 ## v2.0.1 — 2026-12-23
 
 - Trang Dịch hiện tiến trình của từng video: đang chờ, đang dịch nội dung, đang cập nhật ngôn ngữ (n/tổng), xong hoặc lỗi.
